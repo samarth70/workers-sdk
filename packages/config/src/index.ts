@@ -11,6 +11,8 @@ export {
 	writeOutputWorkerConfig,
 } from "./build-output";
 export {
+	BrowserBindingSchema,
+	DurableObjectCreatedExportSchema,
 	InputWorkerSchema,
 	OutputWorkerSchema,
 	ModuleTypeSchema,
