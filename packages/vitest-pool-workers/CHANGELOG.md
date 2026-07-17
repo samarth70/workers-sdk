@@ -1,5 +1,14 @@
 # @cloudflare/vitest-pool-workers
 
+## 0.18.7
+
+### Patch Changes
+
+- [#14739](https://github.com/cloudflare/workers-sdk/pull/14739) [`5eac99e`](https://github.com/cloudflare/workers-sdk/commit/5eac99ec34858f3943f71bf132aa1ba2f5ea3415) Thanks [@Ankcorn](https://github.com/Ankcorn)! - Support testing Streaming Tail Workers in Vitest Pool Workers.
+
+- Updated dependencies [[`f03b108`](https://github.com/cloudflare/workers-sdk/commit/f03b10854d983c353fd4f3d6621b5ed716379ba3), [`d1d6945`](https://github.com/cloudflare/workers-sdk/commit/d1d69450decfb319a2bbf61e4c042b0511ab2618)]:
+  - wrangler@4.113.0
+
 ## 0.18.6
 
 ### Patch Changes
